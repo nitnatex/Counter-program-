@@ -15,6 +15,6 @@ decrease.addEventListener('click',function() {
         countel.innerText=count
 });
 save.addEventListener('click',function() {
-        display.innerText+=' '+count+' - '
+        display.innerText+=' '+count+' - ';
        count=0; 
 });
