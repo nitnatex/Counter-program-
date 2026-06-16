@@ -1,0 +1,42 @@
+body {
+    font-size: 15pt;
+}
+body {
+    font-size: 15pt;
+}
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+div{
+    background-color: lightgray;
+    border-radius: 15px;
+    text-align: center;
+}
+button{
+    padding: 7px;
+    width: 120px;
+    border: 2px, black, solid;
+    border-radius: 5px;
+    display: block;
+    margin-left: 110px;
+   
+}
+#increase{
+    background-color: #C23762;
+    color: white;
+    margin-top: 0px;
+}
+#decrease{
+    background-color: #37C295;
+    color: white;
+    margin-top: 5px; 
+}
+#save{
+    background-color: #37BFC2;
+    color: white;
+    margin-top: 5px; 
+}
+#count-el{
+    font-size:50px;
+}
